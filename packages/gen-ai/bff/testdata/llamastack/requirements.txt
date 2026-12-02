@@ -4,7 +4,7 @@
 aiohttp>=3.9
 milvus-lite==2.5.1
 pymilvus==2.6.9
-chardet==7.1.0
+chardet==7.7.0
 ollama==0.6.1
 pypdf==6.9.0
 regex>=2024.11.6
